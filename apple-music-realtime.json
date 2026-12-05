@@ -1,13 +1,13 @@
 {
-  "updatedDate": "2026-12-05T17:10:46.025Z",
+  "updatedDate": "2026-12-05T21:10:23.918Z",
   "totalEntries": 1,
   "entries": [
     {
       "country": "Belarus",
-      "rank": 171,
-      "previousRank": 120,
-      "change": "-51",
-      "status": "down",
+      "rank": 170,
+      "previousRank": 171,
+      "change": "+1",
+      "status": "up",
       "title": "Who",
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/94/b5/84/94b58450-a0cd-ab97-2f30-0ed3608b5e24/196922987588_Cover.jpg/40x40bb.webp",
       "songLink": "https://music.apple.com/by/song/who/1751773093"
