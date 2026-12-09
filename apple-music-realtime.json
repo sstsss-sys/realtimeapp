@@ -1,11 +1,11 @@
 {
-  "updatedDate": "2026-12-09T00:08:36.582Z",
+  "updatedDate": "2026-12-09T02:08:48.331Z",
   "totalEntries": 2,
   "entries": [
     {
       "country": "Belarus",
-      "rank": 58,
-      "previousRank": 49,
+      "rank": 67,
+      "previousRank": 58,
       "change": "-9",
       "status": "down",
       "title": "Who",
@@ -14,10 +14,10 @@
     },
     {
       "country": "Belarus",
-      "rank": 115,
+      "rank": 135,
       "previousRank": 115,
-      "change": "—",
-      "status": "stable",
+      "change": "-20",
+      "status": "down",
       "title": "Be Mine",
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/94/b5/84/94b58450-a0cd-ab97-2f30-0ed3608b5e24/196922987588_Cover.jpg/40x40bb.webp",
       "songLink": "https://music.apple.com/by/song/be-mine/1751773088"
