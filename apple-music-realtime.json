@@ -1,26 +1,36 @@
 {
-  "updatedDate": "2026-12-11T10:09:00.229Z",
-  "totalEntries": 2,
+  "updatedDate": "2026-12-11T13:08:24.518Z",
+  "totalEntries": 3,
   "entries": [
     {
-      "country": "Solomon Islands",
+      "country": "Belarus",
       "rank": 59,
-      "previousRank": null,
-      "change": "RE",
-      "status": "RE",
+      "previousRank": 99,
+      "change": "+40",
+      "status": "up",
+      "title": "Who",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/94/b5/84/94b58450-a0cd-ab97-2f30-0ed3608b5e24/196922987588_Cover.jpg/40x40bb.webp",
+      "songLink": "https://music.apple.com/by/song/who/1751773093"
+    },
+    {
+      "country": "Solomon Islands",
+      "rank": 94,
+      "previousRank": 59,
+      "change": "-35",
+      "status": "down",
       "title": "Promise",
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/fc/fa/75/fcfa757f-b76b-c42c-f733-3a2c43714bf6/193483453781_Cover.jpg/40x40bb.webp",
       "songLink": "https://music.apple.com/sb/song/promise/1674610366"
     },
     {
       "country": "Belarus",
-      "rank": 99,
-      "previousRank": 40,
-      "change": "-59",
-      "status": "down",
-      "title": "Who",
+      "rank": 193,
+      "previousRank": null,
+      "change": "RE",
+      "status": "RE",
+      "title": "Be Mine",
       "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/94/b5/84/94b58450-a0cd-ab97-2f30-0ed3608b5e24/196922987588_Cover.jpg/40x40bb.webp",
-      "songLink": "https://music.apple.com/by/song/who/1751773093"
+      "songLink": "https://music.apple.com/by/song/be-mine/1751773088"
     }
   ]
 }
